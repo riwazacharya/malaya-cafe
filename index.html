@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Malaya Café — Garden & Artisan Resto-Café, Boudha</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <span class="logo-leaf">✦</span> Malaya
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#events" class="nav-link">Events</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#reserve" class="nav-cta">Reserve</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <!-- Animated leaf particles -->
+      <div class="leaves-container" id="leavesContainer"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-up">✦ Boudha, Kathmandu</p>
+      <h1 class="hero-headline reveal-up delay-1">
+        Escape Into Warm<br />
+        <em>Conversations</em> &<br />
+        Rustic Comfort
+      </h1>
+      <p class="hero-sub reveal-up delay-2">
+        A peaceful garden café experience in the heart of Kathmandu.
+      </p>
+      <div class="hero-btns reveal-up delay-3">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="#reserve" class="btn btn-outline">Reserve a Table</a>
+      </div>
+      <div class="hero-scroll-hint reveal-up delay-4">
+        <span>Scroll to explore</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+    <!-- Floating ambient orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section id="about" class="about">
+    <div class="about-inner">
+      <div class="about-images" data-scroll-reveal>
+        <div class="about-img-main">
+          <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=700&q=80" alt="Malaya Café courtyard" loading="lazy" />
+        </div>
+        <div class="about-img-side">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&q=80" alt="Artisan coffee" loading="lazy" />
+          <div class="about-badge">
+            <span class="badge-num">Since</span>
+            <span class="badge-year">2019</span>
+          </div>
+        </div>
+        <div class="about-img-accent">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=400&q=80" alt="Garden seating" loading="lazy" />
+        </div>
+      </div>
+      <div class="about-text" data-scroll-reveal>
+        <p class="section-eyebrow">Our Story</p>
+        <h2 class="section-title">Where the Garden<br /><em>Becomes the Café</em></h2>
+        <p class="about-desc">
+          Nestled in the spiritual heart of Boudha, Malaya is more than a café — it's a living garden, 
+          a slow-food sanctuary, and a gathering place for those who seek beauty in simplicity. 
+          Surrounded by prayer flags, terracotta walls, and the fragrance of marigolds, 
+          every corner is a story waiting to be savoured.
+        </p>
+        <p class="about-desc">
+          We blend Tibetan warmth with rustic Nepali craftsmanship and artisan culinary traditions — 
+          from hand-brewed single-origin coffees to soul-warming momos and honey-drizzled desserts.
+        </p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num">60+</span>
+            <span class="stat-label">Menu Items</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">5★</span>
+            <span class="stat-label">Guest Rating</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">∞</span>
+            <span class="stat-label">Memories Made</span>
+          </div>
+        </div>
+        <a href="#menu" class="btn btn-primary">Discover Our Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ MENU ═══ -->
+  <section id="menu" class="menu-section">
+    <div class="container">
+      <div class="section-header" data-scroll-reveal>
+        <p class="section-eyebrow">Artisan Kitchen</p>
+        <h2 class="section-title">Our Signature <em>Menu</em></h2>
+        <p class="section-sub">Crafted with love, local ingredients, and a pinch of mountain soul.</p>
+      </div>
+      <div class="menu-tabs" data-scroll-reveal>
+        <button class="tab-btn active" data-tab="coffee">☕ Coffee</button>
+        <button class="tab-btn" data-tab="tibetan">🥟 Tibetan</button>
+        <button class="tab-btn" data-tab="brunch">🥞 Brunch</button>
+        <button class="tab-btn" data-tab="snacks">🌿 Snacks</button>
+        <button class="tab-btn" data-tab="desserts">🍯 Desserts</button>
+      </div>
+      <div class="menu-grid" id="menuGrid">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ COURTYARD PARALLAX ═══ -->
+  <section class="courtyard" id="courtyard">
+    <div class="courtyard-parallax" id="courtyardParallax">
+      <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1600&q=85" alt="Open courtyard" />
+    </div>
+    <div class="courtyard-overlay"></div>
+    <div class="courtyard-content" data-scroll-reveal>
+      <p class="section-eyebrow light">The Experience</p>
+      <h2 class="courtyard-title">The Open<br /><em>Courtyard</em></h2>
+      <p class="courtyard-desc">
+        Under the open sky, surrounded by hanging lanterns and lush greenery — 
+        every seat at Malaya is a front-row view of life at its most beautiful.
+      </p>
+      <a href="#reserve" class="btn btn-cream">Reserve Your Spot</a>
+    </div>
+    <div class="courtyard-features">
+      <div class="cf-item"><i class="fas fa-leaf"></i><span>Garden Seating</span></div>
+      <div class="cf-item"><i class="fas fa-fire"></i><span>Fire Pit Evenings</span></div>
+      <div class="cf-item"><i class="fas fa-music"></i><span>Live Acoustics</span></div>
+      <div class="cf-item"><i class="fas fa-moon"></i><span>Night Canopies</span></div>
+    </div>
+  </section>
+
+  <!-- ═══ GALLERY ═══ -->
+  <section id="gallery" class="gallery-section">
+    <div class="container">
+      <div class="section-header" data-scroll-reveal>
+        <p class="section-eyebrow">Visual Stories</p>
+        <h2 class="section-title">The <em>Malaya</em> Aesthetic</h2>
+        <p class="section-sub">Every corner, crafted to be remembered.</p>
+      </div>
+      <div class="gallery-grid" id="galleryGrid" data-scroll-reveal>
+        <!-- Injected by JS -->
+      </div>
+    </div>
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lb-close" id="lbClose"><i class="fas fa-times"></i></button>
+      <button class="lb-prev" id="lbPrev"><i class="fas fa-chevron-left"></i></button>
+      <button class="lb-next" id="lbNext"><i class="fas fa-chevron-right"></i></button>
+      <div class="lb-img-wrap">
+        <img src="" alt="" id="lbImg" />
+        <p class="lb-caption" id="lbCaption"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ EVENTS ═══ -->
+  <section id="events" class="events-section">
+    <div class="container">
+      <div class="section-header" data-scroll-reveal>
+        <p class="section-eyebrow">Special Moments</p>
+        <h2 class="section-title">Events at <em>Malaya</em></h2>
+        <p class="section-sub">From intimate birthdays to acoustic nights under the stars.</p>
+      </div>
+      <div class="events-grid" data-scroll-reveal>
+        <div class="event-card">
+          <div class="event-icon"><i class="fas fa-birthday-cake"></i></div>
+          <h3>Birthday Gatherings</h3>
+          <p>Celebrate surrounded by nature. We arrange personalized table setups, custom cakes, and a warm garden ambience just for you.</p>
+          <span class="event-tag">Private Setup</span>
+        </div>
+        <div class="event-card featured">
+          <div class="event-glow"></div>
+          <div class="event-icon"><i class="fas fa-guitar"></i></div>
+          <h3>Acoustic Nights</h3>
+          <p>Every Friday evening — local artists, live folk music, warm lanterns, and a menu curated for the night soul. Come lose yourself in sound.</p>
+          <span class="event-tag">Every Friday</span>
+        </div>
+        <div class="event-card">
+          <div class="event-icon"><i class="fas fa-users"></i></div>
+          <h3>Private Meetups</h3>
+          <p>Book our garden corner for intimate team dinners, creative sessions, or that reunion you've been planning for months.</p>
+          <span class="event-tag">Book Ahead</span>
+        </div>
+        <div class="event-card">
+          <div class="event-icon"><i class="fas fa-star"></i></div>
+          <h3>Chill Evenings</h3>
+          <p>No agenda. Just you, your favourite brew, the rustling leaves, and Boudha's evening sky painting above.</p>
+          <span class="event-tag">Daily Dusk</span>
+        </div>
+        <div class="event-card">
+          <div class="event-icon"><i class="fas fa-heart"></i></div>
+          <h3>Couple Experiences</h3>
+          <p>Candlelit tables, curated set-menus, and a garden all to yourselves — because some evenings deserve to be extraordinary.</p>
+          <span class="event-tag">By Request</span>
+        </div>
+        <div class="event-card">
+          <div class="event-icon"><i class="fas fa-drumstickbite"></i></div>
+          <h3>Weekend Brunches</h3>
+          <p>Saturday and Sunday mornings — a lazy spread of artisan food, freshly brewed coffee, and the sound of wind chimes.</p>
+          <span class="event-tag">Weekends</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TESTIMONIALS ═══ -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header" data-scroll-reveal>
+        <p class="section-eyebrow">Guest Voices</p>
+        <h2 class="section-title">What People <em>Say</em></h2>
+      </div>
+      <div class="testi-carousel" data-scroll-reveal>
+        <div class="testi-track" id="testiTrack">
+          <!-- Injected by JS -->
+        </div>
+        <div class="testi-dots" id="testiDots"></div>
+        <div class="testi-nav">
+          <button id="testiPrev"><i class="fas fa-arrow-left"></i></button>
+          <button id="testiNext"><i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ RESERVATION ═══ -->
+  <section id="reserve" class="reservation">
+    <div class="reserve-inner">
+      <div class="reserve-text" data-scroll-reveal>
+        <p class="section-eyebrow light">Book a Table</p>
+        <h2 class="section-title light">Reserve Your<br /><em>Garden Seat</em></h2>
+        <p class="reserve-desc">
+          Secure your spot in our beloved courtyard. We'll set it up just the way you love it.
+        </p>
+        <div class="reserve-info">
+          <div class="ri-item"><i class="fas fa-clock"></i><span>Open: 8AM – 9PM daily</span></div>
+          <div class="ri-item"><i class="fas fa-phone"></i><span>+977 9801234567</span></div>
+          <div class="ri-item"><i class="fas fa-map-marker-alt"></i><span>Boudha, Kathmandu</span></div>
+        </div>
+      </div>
+      <div class="reserve-form-wrap" data-scroll-reveal>
+        <form class="reserve-form" id="reserveForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="rName">Full Name</label>
+              <input type="text" id="rName" placeholder="Your name" required />
+              <span class="form-error">Please enter your name</span>
+            </div>
+            <div class="form-group">
+              <label for="rPhone">Phone</label>
+              <input type="tel" id="rPhone" placeholder="+977 98XXXXXXXX" required />
+              <span class="form-error">Please enter a valid number</span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="rDate">Date</label>
+              <input type="date" id="rDate" required />
+              <span class="form-error">Please select a date</span>
+            </div>
+            <div class="form-group">
+              <label for="rTime">Time</label>
+              <select id="rTime" required>
+                <option value="">Select time</option>
+                <option>8:00 AM</option>
+                <option>9:00 AM</option>
+                <option>10:00 AM</option>
+                <option>11:00 AM</option>
+                <option>12:00 PM</option>
+                <option>1:00 PM</option>
+                <option>2:00 PM</option>
+                <option>3:00 PM</option>
+                <option>4:00 PM</option>
+                <option>5:00 PM</option>
+                <option>6:00 PM</option>
+                <option>7:00 PM</option>
+                <option>8:00 PM</option>
+              </select>
+              <span class="form-error">Please select a time</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="rGuests">Number of Guests</label>
+            <div class="guests-counter">
+              <button type="button" class="gc-btn" id="gMinus">−</button>
+              <span id="guestCount">2</span>
+              <button type="button" class="gc-btn" id="gPlus">+</button>
+            </div>
+            <input type="hidden" id="rGuests" value="2" />
+          </div>
+          <div class="form-group">
+            <label for="rNotes">Special Notes</label>
+            <textarea id="rNotes" rows="3" placeholder="Any requests or special arrangements..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <span>Confirm Reservation</span>
+            <i class="fas fa-arrow-right"></i>
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i>
+            <span>Your table is reserved! We'll call to confirm shortly.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="section-header" data-scroll-reveal>
+        <p class="section-eyebrow">Find Us</p>
+        <h2 class="section-title">Come Visit <em>Malaya</em></h2>
+      </div>
+      <div class="contact-grid" data-scroll-reveal>
+        <div class="contact-cards">
+          <div class="contact-card">
+            <div class="cc-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <h4>Location</h4>
+            <p>Near Boudhanath Stupa<br />Boudha, Kathmandu 44600<br />Nepal</p>
+          </div>
+          <div class="contact-card">
+            <div class="cc-icon"><i class="fas fa-clock"></i></div>
+            <h4>Opening Hours</h4>
+            <p>Monday – Friday<br />8:00 AM – 9:00 PM<br />Weekends: 7:30 AM – 10:00 PM</p>
+          </div>
+          <div class="contact-card">
+            <div class="cc-icon"><i class="fas fa-phone-alt"></i></div>
+            <h4>Call Us</h4>
+            <p>+977 9801234567<br />+977 014XXXXXX<br />malayacafe@gmail.com</p>
+          </div>
+          <div class="contact-card">
+            <div class="cc-icon"><i class="fab fa-instagram"></i></div>
+            <h4>Follow Us</h4>
+            <div class="social-links">
+              <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3531.4968!2d85.3618!3d27.7215!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb1bd0a8c1d2c5%3A0x0!2sBoudhanath%20Stupa!5e0!3m2!1sen!2snp!4v1620000000000!5m2!1sen!2snp"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Malaya Café Location">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">✦ Malaya</a>
+        <p>A garden café where warmth,<br />nature, and artisan food meet.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-nav">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-hours">
+        <h5>Hours</h5>
+        <ul>
+          <li><span>Mon – Fri</span><span>8AM – 9PM</span></li>
+          <li><span>Saturday</span><span>7:30AM – 10PM</span></li>
+          <li><span>Sunday</span><span>7:30AM – 10PM</span></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h5>Stay Connected</h5>
+        <p>Get updates on events and new menu specials.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="your@email.com" id="nlEmail" />
+          <button type="button" id="nlBtn"><i class="fas fa-paper-plane"></i></button>
+        </div>
+        <p class="nl-success" id="nlSuccess">Thank you! You're subscribed. ✦</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Malaya Café, Boudha, Kathmandu. Made with <i class="fas fa-heart"></i> in Nepal.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
